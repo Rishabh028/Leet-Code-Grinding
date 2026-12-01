@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0342-power-of-four) |
+| [0389-find-the-difference](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0389-find-the-difference) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/3513-number-of-unique-xor-triplets-i) |
 ## Tree
 |  |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0389-find-the-difference) |
 | [1980-find-unique-binary-string](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1980-find-unique-binary-string) |
 ## Linked List
 |  |
@@ -231,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0389-find-the-difference](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0389-find-the-difference) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0628-maximum-product-of-three-numbers) |
 ## Greedy
 |  |
@@ -278,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0389-find-the-difference) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
