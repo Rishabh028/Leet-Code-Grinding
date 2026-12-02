@@ -1,16 +1,12 @@
 class Solution {
 public:
     bool isSubsequence(string s, string t) {
-        int sp = 0;
-        int tp = 0;
+        if (s.empty()) return true;
+        size_t idx = 0;
+        for (char c : t) {
 
-        while (sp < s.length() && tp < t.length()) {
-            if (s[sp] == t[tp]) {
-                sp++;
-            }
-            tp++;
+            if (s[idx] == c && ++idx == s.size()) return true;
         }
-
-        return sp == s.length();        
+        return false;
     }
 };
