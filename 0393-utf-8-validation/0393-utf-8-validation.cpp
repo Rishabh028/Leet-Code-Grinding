@@ -1,30 +1,38 @@
 class Solution {
 public:
- 
     bool validUtf8(vector<int>& data) {
-        int remaining = 0;
-        for (auto& x : data) {
-           
-            if (remaining == 0) {
-                if ((x >> 5) == 0b110) {
-                   
-                    remaining = 1;
-                } else if ((x >> 4) == 0b1110) {
-                    
-                     remaining = 2;
-                } else if ((x >> 3) == 0b11110) {
-                   
-                    remaining = 3;
-                } else if ((x >> 7) != 0) {
-             
+        int n = data.size();
+        int temp, count, storeCount = 0;
+
+        for (int i = 0; i < n; i++) {
+            temp = 128; 
+            count = 0;
+
+            while ((data[i] & temp) != 0) {
+                count++;
+                temp >>= 1;
+            }
+
+            if (count > 4) {
+                return false;
+            } else if (count > 1) {
+                if (storeCount != 0) {
+                    return false;
+                }
+                storeCount = count - 1;
+            } else if (count == 0) {
+                if (storeCount != 0) {
                     return false;
                 }
             } else {
-                
-                if ((x >> 6) != 0b10) return false;
-                else remaining--;
+                if (storeCount >= 1) {
+                    storeCount--;
+                } else {
+                    return false;
+                }
             }
         }
-        return remaining == 0;
+
+        return storeCount == 0;
     }
 };
