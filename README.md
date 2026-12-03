@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0376-wiggle-subsequence](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0376-wiggle-subsequence) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0393-utf-8-validation](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0393-utf-8-validation) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0628-maximum-product-of-three-numbers) |
 | [1536-minimum-swaps-to-arrange-a-binary-grid](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1536-minimum-swaps-to-arrange-a-binary-grid) |
 | [1980-find-unique-binary-string](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1980-find-unique-binary-string) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0389-find-the-difference) |
+| [0393-utf-8-validation](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0393-utf-8-validation) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/3513-number-of-unique-xor-triplets-i) |
 ## Tree
 |  |
