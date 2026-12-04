@@ -218,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0241-different-ways-to-add-parentheses](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0241-different-ways-to-add-parentheses) |
 | [0326-power-of-three](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0342-power-of-four) |
+| [0394-decode-string](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0394-decode-string) |
 ## Sorting
 |  |
 | ------- |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0394-decode-string) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
@@ -358,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0234-palindrome-linked-list) |
 | [0341-flatten-nested-list-iterator](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0341-flatten-nested-list-iterator) |
+| [0394-decode-string](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0394-decode-string) |
 ## Bracket Sequences
 |  |
 | ------- |
