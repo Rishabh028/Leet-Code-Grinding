@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0376-wiggle-subsequence](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0376-wiggle-subsequence) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0393-utf-8-validation](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0393-utf-8-validation) |
+| [0396-rotate-function](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0396-rotate-function) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0628-maximum-product-of-three-numbers) |
 | [1536-minimum-swaps-to-arrange-a-binary-grid](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1536-minimum-swaps-to-arrange-a-binary-grid) |
 | [1980-find-unique-binary-string](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1980-find-unique-binary-string) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0313-super-ugly-number](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0313-super-ugly-number) |
 | [0326-power-of-three](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0342-power-of-four) |
+| [0396-rotate-function](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0396-rotate-function) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0628-maximum-product-of-three-numbers) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/3513-number-of-unique-xor-triplets-i) |
 ## Bit Manipulation
@@ -317,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0338-counting-bits) |
 | [0376-wiggle-subsequence](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0376-wiggle-subsequence) |
 | [0392-is-subsequence](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0392-is-subsequence) |
+| [0396-rotate-function](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0396-rotate-function) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [3130-find-all-possible-stable-binary-arrays-ii](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/3130-find-all-possible-stable-binary-arrays-ii) |
 ## Sliding Window
