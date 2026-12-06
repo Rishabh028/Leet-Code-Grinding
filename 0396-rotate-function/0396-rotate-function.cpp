@@ -1,23 +1,24 @@
 class Solution {
 public:
-    int maxRotateFunction(vector<int>& a) {
-        int n=a.size();
-        int s=0;
-        int prev=0;
-        for(int i=0;i<n;i++){
-            prev+=(a[i]*i);
-            s+=a[i];
+    int maxRotateFunction(vector<int>& nums) {
+        int n = nums.size();
+        
+        long sum = 0;
+        long F = 0;
+        
+        for(int i = 0; i < n; i++) {
+            sum += nums[i];
+            F += (long)i * nums[i];
         }
-        int idx=n-1;
-        int ans=prev;
-        for(int i=1;i<n;i++){
-            int x=s-a[idx]-(n-1)*a[idx];
-            prev=prev+x;
-            idx--;
-            ans=max(ans,prev);
+        
+        long result = F;
+        
+        for(int k = 1; k < n; k++) {
+            F = F + sum - (long)n * nums[n - k];
+            
+            result = max(result, F);
         }
-        return ans;
-
-
+        
+        return (int)result;
     }
 };
