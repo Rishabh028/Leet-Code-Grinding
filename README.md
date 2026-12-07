@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0342-power-of-four) |
 | [0396-rotate-function](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0396-rotate-function) |
+| [0398-random-pick-index](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0398-random-pick-index) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0628-maximum-product-of-three-numbers) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/3513-number-of-unique-xor-triplets-i) |
 ## Bit Manipulation
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0389-find-the-difference) |
+| [0398-random-pick-index](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0398-random-pick-index) |
 | [1980-find-unique-binary-string](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1980-find-unique-binary-string) |
 ## Linked List
 |  |
@@ -580,4 +582,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0341-flatten-nested-list-iterator](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0341-flatten-nested-list-iterator) |
+## Reservoir Sampling
+|  |
+| ------- |
+| [0398-random-pick-index](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0398-random-pick-index) |
+## Randomized
+|  |
+| ------- |
+| [0398-random-pick-index](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0398-random-pick-index) |
 <!---LeetCode Topics End-->
