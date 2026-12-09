@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0389-find-the-difference) |
 | [0393-utf-8-validation](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0393-utf-8-validation) |
+| [0401-binary-watch](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0401-binary-watch) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/3513-number-of-unique-xor-triplets-i) |
 ## Tree
 |  |
@@ -343,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0216-combination-sum-iii) |
 | [0282-expression-add-operators](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0282-expression-add-operators) |
+| [0401-binary-watch](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0401-binary-watch) |
 | [1980-find-unique-binary-string](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1980-find-unique-binary-string) |
 ## Prefix Sum
 |  |
