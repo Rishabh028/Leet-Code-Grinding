@@ -250,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0376-wiggle-subsequence](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0376-wiggle-subsequence) |
+| [0402-remove-k-digits](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0402-remove-k-digits) |
 | [1536-minimum-swaps-to-arrange-a-binary-grid](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1536-minimum-swaps-to-arrange-a-binary-grid) |
 ## Matrix
 |  |
@@ -292,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0402-remove-k-digits) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
@@ -368,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0234-palindrome-linked-list) |
 | [0341-flatten-nested-list-iterator](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0341-flatten-nested-list-iterator) |
 | [0394-decode-string](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0402-remove-k-digits) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -592,4 +595,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0398-random-pick-index](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0398-random-pick-index) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0402-remove-k-digits](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0402-remove-k-digits) |
 <!---LeetCode Topics End-->
