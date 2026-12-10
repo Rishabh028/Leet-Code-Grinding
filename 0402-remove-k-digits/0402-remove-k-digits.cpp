@@ -1,50 +1,32 @@
 class Solution {
+    void makeValid(string& s) {
+        if (s.empty()) {
+            s += '0';
+            return;
+        }
+        // we don't want to remove the last digit
+        const int limit = s.size() - 1;
+        int i = 0;
+        while (i < limit && s[i] == '0') i++;
+        s.erase(0, i);
+    }
+
 public:
-    string removeKdigits(string num, int k) {
-        if(num.length() <= k)   
-            return "0";
-        
-        if(k == 0)
-            return num;
-        
-        string res = "";
-        stack <char> s; 
-        
-        s.push(num[0]); 
-        
-        for(int i = 1; i<num.length(); ++i)
-        {
-            while(k > 0 && !s.empty() && num[i] < s.top())
-            {
-                --k;
-                s.pop();
+    string removeKdigits(const string& num, int k) {
+        const int len = num.size();
+        string st(len, 0);
+        int j = 0;
+        st.reserve(len);
+        for (int i = 0; i < len; i++) {
+            while (k > 0 && j > 0 && num[i] < st[j - 1]) {
+                j--;
+                k--;
             }
-            
-            s.push(num[i]);
-            
-            if(s.size() == 1 && num[i] == '0')
-                s.pop();
+            st[j++] = num[i];
         }
-        
-        while(k && !s.empty())
-        {
-            --k;
-            s.pop();
-        }
-        
-        while(!s.empty())
-        {
-            res.push_back(s.top()); 
-            s.pop(); 
-        }
-        
-        reverse(res.begin(),res.end()); 
-        
-        if(res.length() == 0)
-            return "0";
-        
-        return res;
-        
-        
+        j -= k;
+        st.resize(j);
+        makeValid(st);
+        return st;
     }
 };
