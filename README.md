@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0226-invert-binary-tree) |
 | [0341-flatten-nested-list-iterator](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0341-flatten-nested-list-iterator) |
+| [0404-sum-of-left-leaves](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0404-sum-of-left-leaves) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 ## Depth-First Search
 |  |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0226-invert-binary-tree) |
 | [0341-flatten-nested-list-iterator](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0341-flatten-nested-list-iterator) |
+| [0404-sum-of-left-leaves](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0404-sum-of-left-leaves) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 ## Binary Tree
 |  |
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0145-binary-tree-postorder-traversal) |
 | [0222-count-complete-tree-nodes](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0226-invert-binary-tree) |
+| [0404-sum-of-left-leaves](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0404-sum-of-left-leaves) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 ## Hash Table
 |  |
@@ -486,6 +489,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0226-invert-binary-tree) |
 | [0279-perfect-squares](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0279-perfect-squares) |
+| [0404-sum-of-left-leaves](https://github.com/Rishabh028/Leet-Code-Grinding/tree/master/0404-sum-of-left-leaves) |
 ## Binary Search Tree
 |  |
 | ------- |
