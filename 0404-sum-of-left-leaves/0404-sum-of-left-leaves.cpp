@@ -12,18 +12,34 @@
 class Solution {
 public:
     int sumOfLeftLeaves(TreeNode* root) {
-        return dfs(root, false);
-    }
-    
-    int dfs(TreeNode* node, bool isLeft) {
-        if (!node) {
+        
+        int sum=0;
+
+        if(root==NULL){
             return 0;
         }
-        if (!node->left && !node->right) {
-            return isLeft ? node->val : 0;
-        }
-        int leftSum = dfs(node->left, true);  
-        int rightSum = dfs(node->right, false); 
-        return leftSum + rightSum;
+        queue<TreeNode*> q;
+        q.push(root);
+
+        while(!q.empty()){
+            int len= q.size();
+            vector<int> sub;
+            for(int i=0;i<len;i++){
+                TreeNode *n = q.front();
+                q.pop();
+                
+                if(n->left){
+                    q.push(n->left);
+                if(n->left->left == NULL && n->left->right==NULL){
+                    sum+=n->left->val;
+                }
+                }
+                if(n->right){
+                    q.push(n->right);
+
+                }
+            }
+        }       
+        return sum;
     }
 };
