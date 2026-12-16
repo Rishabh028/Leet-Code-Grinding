@@ -2,22 +2,23 @@ class Solution {
 public:
     string frequencySort(string s) {
         unordered_map<char, int> freq;
-        for(auto ch : s){
-            freq[ch]+=1;
-        }
-        vector<pair<int, char>> v;
-        string ans="";
-        for(auto it : freq){
-            v.push_back({it.second, it.first});
+        for (char c : s) {
+            freq[c]++;
         }
 
-        sort(v.begin(), v.end());
+    
+        vector<string> buckets(s.length() + 1, "");
 
-        for(int i=v.size()-1; i>=0; i--){
-            if(v[i].first>0) ans+=string( v[i].first,v[i].second);
-            else break;
+        for (auto const& [key, val] : freq) {
+            buckets[val].append(val, key);
+        }
+      string result = "";
+        for (int i = s.length(); i >= 1; --i) {
+            if (!buckets[i].empty()) {
+                result += buckets[i];
+            }
         }
 
-        return ans;
+        return result;
     }
 };
