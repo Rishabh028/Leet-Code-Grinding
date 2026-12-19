@@ -1,29 +1,25 @@
 class Solution {
 public:
     bool repeatedSubstringPattern(string s) {
-        int n=s.size();
-        vector<int>lps(n,0);
-        int i=1;
-        int len=0;
-        while(i<n){
-            if(s[i]==s[len]){
-                len++;
-                lps[i]=len;
-                i++;
-            }
-            else{
-                if(len!=0){
-                    len=lps[len-1];
+        const size_t n = s.size();
+        if (n < 2) return false;           
 
-                }
-                else{
-                    lps[i]=0;
-                    i++;
-                }
+        uint16_t divs[64];
+        size_t m = 0;
+        for (size_t i = 1; i * i <= n; ++i) {
+            if (n % i != 0) continue;
+            divs[m++] = static_cast<uint16_t>(i);
+            if (const size_t j = n / i; j != i && j != n) {
+                divs[m++] = static_cast<uint16_t>(j);
             }
         }
-        int cand=n-lps[n-1];
-        if(lps[n-1]>0 && n%cand==0)return true;
+        sort(divs, divs + m);
+
+        const char* base = s.data();
+        for (size_t k = 0; k < m; ++k) {
+            const size_t d = divs[k];
+            if (memcmp(base + d, base, n - d) == 0) return true;
+        }
         return false;
     }
 };
